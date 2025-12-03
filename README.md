@@ -1,0 +1,2 @@
+# DIVINE
+SUM OF ARRAY
